@@ -17,5 +17,7 @@
 ## 📷 Screenshots
 ![](TTT_1.png)
 ![](TTT_2.png)
+![](TTT_3.png)
+![](TTT_4.png)
 
 © NebulaStack
