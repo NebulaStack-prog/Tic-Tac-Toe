@@ -5,17 +5,17 @@
 > Classic Tic-Tac-Toe for two players on one screen.
 
 ## 💻 Project Run
-- Open with Python: [Calculator_v.1.py](Calculator_v.1.py)
+- Open with Python: [TicTacToe.py](TicTacToe.py)
   
-- Or download exe: [Calculator_v.1.exe](https://github.com/NebulaStack-prog/Calculator-v.1/releases/tag/v1.0)
+- Or download exe: [TicTacToe.exe](https://github.com/NebulaStack-prog/Calculator-v.1/releases/tag/v1.0)
 
 ## 📄 Full Documentation
-- 🇷🇺  Russian version: [Documentation](Calculator_v.1_RU.md)
+- 🇷🇺  Russian version: [Documentation](TTT_RU.md)
   
-- 🇺🇲  English version: [Documentation](Calculator_v.1_EN.md)
+- 🇺🇲  English version: [Documentation](TTT_EN.md)
   
 ## 📷 Screenshots
-![](Calc_v.1_1.jpg)
-![](Calc_v.1_2.jpg)
+![](TTT_1.png)
+![](TTT_2.png)
 
 © NebulaStack
