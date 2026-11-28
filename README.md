@@ -38,9 +38,9 @@ A local two-player implementation of Tic-Tac-Toe with a graphical board and auto
 
 ## 📦 Installation
 
-- Download EXE from Releases: [more...](https://github.com/NebulaStack-prog/Tic-Tac-Toe/releases/tag/v1.0.0)
+- Download the Windows executable from Releases: [more...](https://github.com/NebulaStack-prog/Tic-Tac-Toe/releases/tag/v1.0.0)
 
-- Or run with Python: [more...](TicTacToe.py)
+- Or run with Python original source code: [more...](TicTacToe.py)
 
 ## 📄 Documentation
 
